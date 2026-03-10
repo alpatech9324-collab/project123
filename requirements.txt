@@ -1,0 +1,8 @@
+flask
+flask_sqlalchemy
+flask_wtf
+werkzeug
+
+
+for employer user name anand pass; 9324
+for helper user name rahul pass;9324
